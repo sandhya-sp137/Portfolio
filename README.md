@@ -139,7 +139,7 @@ npm run preview
 
 ## 🌐 Live Demo
 
-Visit the live portfolio: [Portfolio Website](https://your-domain.com)
+Visit the live portfolio: [Portfolio Website](https://01a0107f-6dc6-7182-99bb-02f13abe8f70.arena.site/)
 
 ## 📄 Content
 
@@ -187,7 +187,7 @@ Final-year B.Tech student in Artificial Intelligence & Data Science from Dr. Bab
 - **Phone**: +91 8010108672
 - **Location**: Sangli, Maharashtra
 - **GitHub**: [sandhya-sp137](https://github.com/sandhya-sp137)
-- **LinkedIn**: [sandhya-potadar-43a7952a0](https://linkedin.com/in/sandhya-potadar-43a7952a0)
+- **LinkedIn**: [sandhya-potadar-43a7952a0](https://www.linkedin.com/in/sandhya-potadar137/)
 
 ## 🎯 Features to Extend
 
